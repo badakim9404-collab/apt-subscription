@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05 06:04:23",
-  "total_collected": 73,
-  "total_filtered": 30,
+  "updated_at": "2026-12-06 05:50:22",
+  "total_collected": 71,
+  "total_filtered": 29,
   "items": [
     {
       "id": "2026000414",
@@ -1016,160 +1016,6 @@
       ]
     },
     {
-      "id": "2026000399",
-      "name": "브라운스톤 월곡 센트럴",
-      "region": "서울",
-      "sido": "서울",
-      "sigungu": "",
-      "address": "서울특별시 성북구 하월곡동 70-4번지 일원",
-      "constructor": "동신아파트 소규모재건축정비사업조합",
-      "homepage": "https://www.브라운스톤월곡센트럴.com",
-      "total_households": 62,
-      "status": "마감",
-      "subscription_type": "APT",
-      "max_profit": 518741768,
-      "schedule": {
-        "announcement_date": "2026-08-28",
-        "special_supply_date": "2026-09-07",
-        "first_priority_date": "2026-09-08",
-        "second_priority_date": "2026-09-10",
-        "winner_announce_date": "2026-09-16",
-        "contract_start": "2026-09-28",
-        "contract_end": "2026-09-30",
-        "move_in_date": "202903",
-        "receipt_start": "2026-09-07",
-        "receipt_end": "2026-09-10"
-      },
-      "qualification": {
-        "region_limit": "",
-        "house_type": "APT",
-        "rent_secd": "분양주택",
-        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000399&pblancNo=2026000399"
-      },
-      "regulations": {
-        "is_speculative_zone": true,
-        "is_adjusted_zone": true,
-        "is_price_cap": false,
-        "is_public_zone": false,
-        "resale_restriction": {
-          "period": "소유권이전등기 시까지",
-          "detail": "투기과열지구 내 전매 금지. 소유권이전등기 완료 전까지 전매 불가.",
-          "severity": "강함"
-        },
-        "rewin_restriction": {
-          "period": "10년",
-          "detail": "투기과열지구 당첨 시 10년간 재당첨 제한."
-        },
-        "residency_obligation": {
-          "period": "없음",
-          "detail": "거주의무 없음.",
-          "required": false
-        }
-      },
-      "models": [
-        {
-          "housing_type": "059.9442A",
-          "supply_area": 81.6956,
-          "exclusive_area": 59.9442,
-          "supply_price": 910000000,
-          "price_per_pyeong": 36823011,
-          "market_price": 1381085057,
-          "profit": 471085057,
-          "household_count": 7,
-          "price_source": "실거래 중위가 (62건)",
-          "funding": {
-            "down_payment": 91000000,
-            "interim_payment": 546000000,
-            "balance": 273000000,
-            "estimated_jeonse": 828651034,
-            "jeonse_investment": 81348966,
-            "loan_amount": 455000000,
-            "loan_investment": 455000000,
-            "ltv_rate": 0.5,
-            "ltv_limit": 455000000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 43680000,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
-          "housing_type": "059.9442B",
-          "supply_area": 81.6956,
-          "exclusive_area": 59.9442,
-          "supply_price": 892000000,
-          "price_per_pyeong": 36094644,
-          "market_price": 1381085057,
-          "profit": 489085057,
-          "household_count": 6,
-          "price_source": "실거래 중위가 (62건)",
-          "funding": {
-            "down_payment": 89200000,
-            "interim_payment": 535200000,
-            "balance": 267600000,
-            "estimated_jeonse": 828651034,
-            "jeonse_investment": 63348966,
-            "loan_amount": 600000000,
-            "loan_investment": 292000000,
-            "ltv_rate": 0.8,
-            "ltv_limit": 600000000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 42816000,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
-          "housing_type": "059.9293C",
-          "supply_area": 81.5083,
-          "exclusive_area": 59.9293,
-          "supply_price": 862000000,
-          "price_per_pyeong": 34960851,
-          "market_price": 1380741768,
-          "profit": 518741768,
-          "household_count": 9,
-          "price_source": "실거래 중위가 (62건)",
-          "funding": {
-            "down_payment": 86200000,
-            "interim_payment": 517200000,
-            "balance": 258600000,
-            "estimated_jeonse": 828445060,
-            "jeonse_investment": 33554940,
-            "loan_amount": 600000000,
-            "loan_investment": 262000000,
-            "ltv_rate": 0.8,
-            "ltv_limit": 600000000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 41376000,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
-          "housing_type": "074.9610 ",
-          "supply_area": 102.5132,
-          "exclusive_area": 74.961,
-          "supply_price": 1075000000,
-          "price_per_pyeong": 34666121,
-          "market_price": 1279649752,
-          "profit": 204649752,
-          "household_count": 5,
-          "price_source": "실거래 중위가 (31건)",
-          "funding": {
-            "down_payment": 107500000,
-            "interim_payment": 645000000,
-            "balance": 322500000,
-            "estimated_jeonse": 767789851,
-            "jeonse_investment": 307210149,
-            "loan_amount": 537500000,
-            "loan_investment": 537500000,
-            "ltv_rate": 0.5,
-            "ltv_limit": 537500000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 51600000,
-            "jeonse_ratio": 0.6
-          }
-        }
-      ]
-    },
-    {
       "id": "2026820010",
       "name": "인천계양 A17블록 신혼희망타운(공공분양)(본청약)",
       "region": "인천",
@@ -2080,7 +1926,7 @@
       "total_households": 1,
       "status": "접수예정",
       "subscription_type": "무순위/잔여",
-      "max_profit": 137997899,
+      "max_profit": 137995099,
       "schedule": {
         "announcement_date": "2026-12-02",
         "special_supply_date": "2026-12-07",
@@ -2126,16 +1972,16 @@
           "exclusive_area": 84.9903,
           "supply_price": 457000000,
           "price_per_pyeong": 13803275,
-          "market_price": 594997899,
-          "profit": 137997899,
+          "market_price": 594995099,
+          "profit": 137995099,
           "household_count": 0,
-          "price_source": "실거래 중위가 (663건)",
+          "price_source": "실거래 중위가 (662건)",
           "funding": {
             "down_payment": 45700000,
             "interim_payment": 274200000,
             "balance": 137100000,
-            "estimated_jeonse": 356998739,
-            "jeonse_investment": 100001261,
+            "estimated_jeonse": 356997059,
+            "jeonse_investment": 100002941,
             "loan_amount": 365600000,
             "loan_investment": 91400000,
             "ltv_rate": 0.8,
@@ -3218,6 +3064,31 @@
       },
       "models": [
         {
+          "housing_type": "38D",
+          "supply_area": 0.0,
+          "exclusive_area": 38.04,
+          "supply_price": 589990000,
+          "price_per_pyeong": 589990000,
+          "market_price": 492657476,
+          "profit": -97332524,
+          "household_count": 4,
+          "price_source": "실거래 중위가 (31건, x78%)",
+          "funding": {
+            "down_payment": 58999000,
+            "interim_payment": 353994000,
+            "balance": 176997000,
+            "estimated_jeonse": 295594485,
+            "jeonse_investment": 294395515,
+            "loan_amount": 471992000,
+            "loan_investment": 117998000,
+            "ltv_rate": 0.8,
+            "ltv_limit": 471992000,
+            "dsr_limit_amount": 957078683,
+            "interim_interest": 28319520,
+            "jeonse_ratio": 0.6
+          }
+        },
+        {
           "housing_type": "35A",
           "supply_area": 0.0,
           "exclusive_area": 35.83,
@@ -3243,27 +3114,27 @@
           }
         },
         {
-          "housing_type": "38D",
+          "housing_type": "32E",
           "supply_area": 0.0,
-          "exclusive_area": 38.04,
-          "supply_price": 589990000,
-          "price_per_pyeong": 589990000,
-          "market_price": 492657476,
-          "profit": -97332524,
-          "household_count": 4,
-          "price_source": "실거래 중위가 (31건, x78%)",
+          "exclusive_area": 32.84,
+          "supply_price": 570180000,
+          "price_per_pyeong": 570180000,
+          "market_price": 425310255,
+          "profit": -144869745,
+          "household_count": 1,
+          "price_source": "실거래 중위가 (32건, x78%)",
           "funding": {
-            "down_payment": 58999000,
-            "interim_payment": 353994000,
-            "balance": 176997000,
-            "estimated_jeonse": 295594485,
-            "jeonse_investment": 294395515,
-            "loan_amount": 471992000,
-            "loan_investment": 117998000,
+            "down_payment": 57018000,
+            "interim_payment": 342108000,
+            "balance": 171054000,
+            "estimated_jeonse": 255186153,
+            "jeonse_investment": 314993847,
+            "loan_amount": 456144000,
+            "loan_investment": 114036000,
             "ltv_rate": 0.8,
-            "ltv_limit": 471992000,
+            "ltv_limit": 456144000,
             "dsr_limit_amount": 957078683,
-            "interim_interest": 28319520,
+            "interim_interest": 27368640,
             "jeonse_ratio": 0.6
           }
         },
@@ -3339,31 +3210,6 @@
             "ltv_limit": 474496000,
             "dsr_limit_amount": 957078683,
             "interim_interest": 28469760,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
-          "housing_type": "32E",
-          "supply_area": 0.0,
-          "exclusive_area": 32.84,
-          "supply_price": 570180000,
-          "price_per_pyeong": 570180000,
-          "market_price": 425310255,
-          "profit": -144869745,
-          "household_count": 1,
-          "price_source": "실거래 중위가 (32건, x78%)",
-          "funding": {
-            "down_payment": 57018000,
-            "interim_payment": 342108000,
-            "balance": 171054000,
-            "estimated_jeonse": 255186153,
-            "jeonse_investment": 314993847,
-            "loan_amount": 456144000,
-            "loan_investment": 114036000,
-            "ltv_rate": 0.8,
-            "ltv_limit": 456144000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 27368640,
             "jeonse_ratio": 0.6
           }
         }
@@ -3809,6 +3655,31 @@
       },
       "models": [
         {
+          "housing_type": "84OA",
+          "supply_area": 0.0,
+          "exclusive_area": 84.73,
+          "supply_price": 1322000000,
+          "price_per_pyeong": 1322000000,
+          "market_price": 913685507,
+          "profit": -408314493,
+          "household_count": 56,
+          "price_source": "실거래 중위가 (69건, x65%)",
+          "funding": {
+            "down_payment": 132200000,
+            "interim_payment": 793200000,
+            "balance": 396600000,
+            "estimated_jeonse": 548211304,
+            "jeonse_investment": 773788696,
+            "loan_amount": 957078683,
+            "loan_investment": 364921317,
+            "ltv_rate": 0.8,
+            "ltv_limit": 1057600000,
+            "dsr_limit_amount": 957078683,
+            "interim_interest": 63456000,
+            "jeonse_ratio": 0.6
+          }
+        },
+        {
           "housing_type": "84OPB",
           "supply_area": 0.0,
           "exclusive_area": 84.93,
@@ -3830,56 +3701,6 @@
             "ltv_limit": 1112800000,
             "dsr_limit_amount": 957078683,
             "interim_interest": 66768000,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
-          "housing_type": "84OPA",
-          "supply_area": 0.0,
-          "exclusive_area": 84.95,
-          "supply_price": 1391000000,
-          "price_per_pyeong": 1391000000,
-          "market_price": 916057876,
-          "profit": -474942124,
-          "household_count": 2,
-          "price_source": "실거래 중위가 (69건, x65%)",
-          "funding": {
-            "down_payment": 139100000,
-            "interim_payment": 834600000,
-            "balance": 417300000,
-            "estimated_jeonse": 549634725,
-            "jeonse_investment": 841365275,
-            "loan_amount": 957078683,
-            "loan_investment": 433921317,
-            "ltv_rate": 0.8,
-            "ltv_limit": 1112800000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 66768000,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
-          "housing_type": "84OB",
-          "supply_area": 0.0,
-          "exclusive_area": 84.97,
-          "supply_price": 1325000000,
-          "price_per_pyeong": 1325000000,
-          "market_price": 916273546,
-          "profit": -408726454,
-          "household_count": 56,
-          "price_source": "실거래 중위가 (69건, x65%)",
-          "funding": {
-            "down_payment": 132500000,
-            "interim_payment": 795000000,
-            "balance": 397500000,
-            "estimated_jeonse": 549764127,
-            "jeonse_investment": 775235873,
-            "loan_amount": 957078683,
-            "loan_investment": 367921317,
-            "ltv_rate": 0.8,
-            "ltv_limit": 1060000000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 63600000,
             "jeonse_ratio": 0.6
           }
         },
@@ -3909,27 +3730,52 @@
           }
         },
         {
-          "housing_type": "84OA",
+          "housing_type": "84OB",
           "supply_area": 0.0,
-          "exclusive_area": 84.73,
-          "supply_price": 1322000000,
-          "price_per_pyeong": 1322000000,
-          "market_price": 913685507,
-          "profit": -408314493,
+          "exclusive_area": 84.97,
+          "supply_price": 1325000000,
+          "price_per_pyeong": 1325000000,
+          "market_price": 916273546,
+          "profit": -408726454,
           "household_count": 56,
           "price_source": "실거래 중위가 (69건, x65%)",
           "funding": {
-            "down_payment": 132200000,
-            "interim_payment": 793200000,
-            "balance": 396600000,
-            "estimated_jeonse": 548211304,
-            "jeonse_investment": 773788696,
+            "down_payment": 132500000,
+            "interim_payment": 795000000,
+            "balance": 397500000,
+            "estimated_jeonse": 549764127,
+            "jeonse_investment": 775235873,
             "loan_amount": 957078683,
-            "loan_investment": 364921317,
+            "loan_investment": 367921317,
             "ltv_rate": 0.8,
-            "ltv_limit": 1057600000,
+            "ltv_limit": 1060000000,
             "dsr_limit_amount": 957078683,
-            "interim_interest": 63456000,
+            "interim_interest": 63600000,
+            "jeonse_ratio": 0.6
+          }
+        },
+        {
+          "housing_type": "84OPA",
+          "supply_area": 0.0,
+          "exclusive_area": 84.95,
+          "supply_price": 1391000000,
+          "price_per_pyeong": 1391000000,
+          "market_price": 916057876,
+          "profit": -474942124,
+          "household_count": 2,
+          "price_source": "실거래 중위가 (69건, x65%)",
+          "funding": {
+            "down_payment": 139100000,
+            "interim_payment": 834600000,
+            "balance": 417300000,
+            "estimated_jeonse": 549634725,
+            "jeonse_investment": 841365275,
+            "loan_amount": 957078683,
+            "loan_investment": 433921317,
+            "ltv_rate": 0.8,
+            "ltv_limit": 1112800000,
+            "dsr_limit_amount": 957078683,
+            "interim_interest": 66768000,
             "jeonse_ratio": 0.6
           }
         }
