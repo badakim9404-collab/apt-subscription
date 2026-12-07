@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06 05:50:22",
-  "total_collected": 71,
-  "total_filtered": 29,
+  "updated_at": "2026-12-07 06:11:37",
+  "total_collected": 69,
+  "total_filtered": 27,
   "items": [
     {
       "id": "2026000414",
@@ -937,85 +937,6 @@
       ]
     },
     {
-      "id": "2026930047",
-      "name": "청량리 롯데캐슬 하이루체",
-      "region": "서울",
-      "sido": "서울",
-      "sigungu": "",
-      "address": "서울특별시 동대문구 청량리동 199번지 일원",
-      "constructor": "청량리제7구역주택재개발정비사업조합",
-      "homepage": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
-      "total_households": 1,
-      "status": "접수마감",
-      "subscription_type": "무순위/잔여",
-      "max_profit": 571157308,
-      "schedule": {
-        "announcement_date": "2026-11-26",
-        "special_supply_date": null,
-        "first_priority_date": "",
-        "second_priority_date": "",
-        "winner_announce_date": "2026-12-07",
-        "contract_start": "2026-12-10",
-        "contract_end": "2026-12-10",
-        "move_in_date": "202612",
-        "receipt_start": "2026-12-02",
-        "receipt_end": "2026-12-02"
-      },
-      "qualification": {
-        "region_limit": "",
-        "house_type": "불법행위 재공급",
-        "rent_secd": "",
-        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047"
-      },
-      "regulations": {
-        "is_speculative_zone": false,
-        "is_adjusted_zone": false,
-        "is_price_cap": false,
-        "is_public_zone": false,
-        "resale_restriction": {
-          "period": "6개월~1년",
-          "detail": "비규제지역. 최소 전매제한 적용.",
-          "severity": "약함"
-        },
-        "rewin_restriction": {
-          "period": "없음",
-          "detail": "비규제지역은 재당첨 제한 없음."
-        },
-        "residency_obligation": {
-          "period": "없음",
-          "detail": "거주의무 없음.",
-          "required": false
-        }
-      },
-      "models": [
-        {
-          "housing_type": "059.9314B",
-          "supply_area": 81.5514,
-          "exclusive_area": 59.9314,
-          "supply_price": 823830000,
-          "price_per_pyeong": 33395100,
-          "market_price": 1394987308,
-          "profit": 571157308,
-          "household_count": 1,
-          "price_source": "실거래 중위가 (42건)",
-          "funding": {
-            "down_payment": 82383000,
-            "interim_payment": 494298000,
-            "balance": 247149000,
-            "estimated_jeonse": 836992384,
-            "jeonse_investment": -13162384,
-            "loan_amount": 659064000,
-            "loan_investment": 164766000,
-            "ltv_rate": 0.8,
-            "ltv_limit": 659064000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 39543840,
-            "jeonse_ratio": 0.6
-          }
-        }
-      ]
-    },
-    {
       "id": "2026820010",
       "name": "인천계양 A17블록 신혼희망타운(공공분양)(본청약)",
       "region": "인천",
@@ -1924,7 +1845,7 @@
       "constructor": "시흥도시공사",
       "homepage": null,
       "total_households": 1,
-      "status": "접수예정",
+      "status": "접수마감",
       "subscription_type": "무순위/잔여",
       "max_profit": 137995099,
       "schedule": {
@@ -1988,85 +1909,6 @@
             "ltv_limit": 365600000,
             "dsr_limit_amount": 957078683,
             "interim_interest": 21936000,
-            "jeonse_ratio": 0.6
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026820009",
-      "name": "남양주진접2지구 A-4블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고",
-      "region": "경기",
-      "sido": "경기",
-      "sigungu": "",
-      "address": "경기도 남양주시 진접읍 내각리, 연평리 일원 남양주진접2 공공주택지구 A-4블록",
-      "constructor": "한국토지주택공사 경기북부지역본부",
-      "homepage": "https://apply.lh.or.kr",
-      "total_households": 5,
-      "status": "마감",
-      "subscription_type": "APT",
-      "max_profit": 103584623,
-      "schedule": {
-        "announcement_date": "2026-08-31",
-        "special_supply_date": null,
-        "first_priority_date": "2026-09-08",
-        "second_priority_date": "2026-09-09",
-        "winner_announce_date": "2026-09-16",
-        "contract_start": "2026-12-10",
-        "contract_end": "2026-12-11",
-        "move_in_date": "202804",
-        "receipt_start": "2026-09-08",
-        "receipt_end": "2026-09-09"
-      },
-      "qualification": {
-        "region_limit": "",
-        "house_type": "신혼희망타운",
-        "rent_secd": "분양주택",
-        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820009&pblancNo=2026820009"
-      },
-      "regulations": {
-        "is_speculative_zone": false,
-        "is_adjusted_zone": false,
-        "is_price_cap": true,
-        "is_public_zone": true,
-        "resale_restriction": {
-          "period": "3~5년",
-          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 3~5년.",
-          "severity": "보통"
-        },
-        "rewin_restriction": {
-          "period": "없음",
-          "detail": "비규제지역은 재당첨 제한 없음."
-        },
-        "residency_obligation": {
-          "period": "2~3년",
-          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 2~3년 실거주 의무.",
-          "required": true
-        }
-      },
-      "models": [
-        {
-          "housing_type": "055.0000O",
-          "supply_area": 78.4514,
-          "exclusive_area": 55.0,
-          "supply_price": 384460000,
-          "price_per_pyeong": 16200448,
-          "market_price": 488044623,
-          "profit": 103584623,
-          "household_count": 0,
-          "price_source": "실거래 중위가 (366건)",
-          "funding": {
-            "down_payment": 38446000,
-            "interim_payment": 230676000,
-            "balance": 115338000,
-            "estimated_jeonse": 292826773,
-            "jeonse_investment": 91633227,
-            "loan_amount": 307568000,
-            "loan_investment": 76892000,
-            "ltv_rate": 0.8,
-            "ltv_limit": 307568000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 18454080,
             "jeonse_ratio": 0.6
           }
         }
@@ -2188,7 +2030,7 @@
       "constructor": "(주)디케이이엔씨",
       "homepage": "https://용인동일하이빌파크밸리2단지.com",
       "total_households": 661,
-      "status": "접수예정",
+      "status": "접수중",
       "subscription_type": "APT",
       "max_profit": 0,
       "schedule": {
@@ -2241,7 +2083,7 @@
       "constructor": "한국토지주택공사 경기남부지역본부",
       "homepage": "https://apply.lh.or.kr",
       "total_households": 726,
-      "status": "접수예정",
+      "status": "접수중",
       "subscription_type": "APT",
       "max_profit": 0,
       "schedule": {
@@ -2294,7 +2136,7 @@
       "constructor": "(주)청라스마트시티",
       "homepage": "https://www.arkone-prugio.com",
       "total_households": 987,
-      "status": "접수예정",
+      "status": "접수마감",
       "subscription_type": "오피스텔/도시형",
       "max_profit": 0,
       "schedule": {
@@ -2400,7 +2242,7 @@
       "constructor": "케이비부동산신탁(주)",
       "homepage": "https://아크메르동탄.kr",
       "total_households": 371,
-      "status": "접수예정",
+      "status": "접수마감",
       "subscription_type": "무순위/잔여",
       "max_profit": 0,
       "schedule": {
@@ -2453,7 +2295,7 @@
       "constructor": "케이비부동산신탁(주)",
       "homepage": "https://아크메르동탄.kr",
       "total_households": 182,
-      "status": "접수예정",
+      "status": "접수마감",
       "subscription_type": "무순위/잔여",
       "max_profit": 0,
       "schedule": {
@@ -3064,31 +2906,6 @@
       },
       "models": [
         {
-          "housing_type": "38D",
-          "supply_area": 0.0,
-          "exclusive_area": 38.04,
-          "supply_price": 589990000,
-          "price_per_pyeong": 589990000,
-          "market_price": 492657476,
-          "profit": -97332524,
-          "household_count": 4,
-          "price_source": "실거래 중위가 (31건, x78%)",
-          "funding": {
-            "down_payment": 58999000,
-            "interim_payment": 353994000,
-            "balance": 176997000,
-            "estimated_jeonse": 295594485,
-            "jeonse_investment": 294395515,
-            "loan_amount": 471992000,
-            "loan_investment": 117998000,
-            "ltv_rate": 0.8,
-            "ltv_limit": 471992000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 28319520,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
           "housing_type": "35A",
           "supply_area": 0.0,
           "exclusive_area": 35.83,
@@ -3114,27 +2931,27 @@
           }
         },
         {
-          "housing_type": "32E",
+          "housing_type": "38D",
           "supply_area": 0.0,
-          "exclusive_area": 32.84,
-          "supply_price": 570180000,
-          "price_per_pyeong": 570180000,
-          "market_price": 425310255,
-          "profit": -144869745,
-          "household_count": 1,
-          "price_source": "실거래 중위가 (32건, x78%)",
+          "exclusive_area": 38.04,
+          "supply_price": 589990000,
+          "price_per_pyeong": 589990000,
+          "market_price": 492657476,
+          "profit": -97332524,
+          "household_count": 4,
+          "price_source": "실거래 중위가 (31건, x78%)",
           "funding": {
-            "down_payment": 57018000,
-            "interim_payment": 342108000,
-            "balance": 171054000,
-            "estimated_jeonse": 255186153,
-            "jeonse_investment": 314993847,
-            "loan_amount": 456144000,
-            "loan_investment": 114036000,
+            "down_payment": 58999000,
+            "interim_payment": 353994000,
+            "balance": 176997000,
+            "estimated_jeonse": 295594485,
+            "jeonse_investment": 294395515,
+            "loan_amount": 471992000,
+            "loan_investment": 117998000,
             "ltv_rate": 0.8,
-            "ltv_limit": 456144000,
+            "ltv_limit": 471992000,
             "dsr_limit_amount": 957078683,
-            "interim_interest": 27368640,
+            "interim_interest": 28319520,
             "jeonse_ratio": 0.6
           }
         },
@@ -3212,6 +3029,31 @@
             "interim_interest": 28469760,
             "jeonse_ratio": 0.6
           }
+        },
+        {
+          "housing_type": "32E",
+          "supply_area": 0.0,
+          "exclusive_area": 32.84,
+          "supply_price": 570180000,
+          "price_per_pyeong": 570180000,
+          "market_price": 425310255,
+          "profit": -144869745,
+          "household_count": 1,
+          "price_source": "실거래 중위가 (32건, x78%)",
+          "funding": {
+            "down_payment": 57018000,
+            "interim_payment": 342108000,
+            "balance": 171054000,
+            "estimated_jeonse": 255186153,
+            "jeonse_investment": 314993847,
+            "loan_amount": 456144000,
+            "loan_investment": 114036000,
+            "ltv_rate": 0.8,
+            "ltv_limit": 456144000,
+            "dsr_limit_amount": 957078683,
+            "interim_interest": 27368640,
+            "jeonse_ratio": 0.6
+          }
         }
       ]
     },
@@ -3225,7 +3067,7 @@
       "constructor": "주식회사 대광 에이엠씨,한아건설주식회사",
       "homepage": "https://www.송도대광로제비앙모아엘가.com",
       "total_households": 592,
-      "status": "접수예정",
+      "status": "접수중",
       "subscription_type": "APT",
       "max_profit": -114944998,
       "schedule": {
@@ -3655,31 +3497,6 @@
       },
       "models": [
         {
-          "housing_type": "84OA",
-          "supply_area": 0.0,
-          "exclusive_area": 84.73,
-          "supply_price": 1322000000,
-          "price_per_pyeong": 1322000000,
-          "market_price": 913685507,
-          "profit": -408314493,
-          "household_count": 56,
-          "price_source": "실거래 중위가 (69건, x65%)",
-          "funding": {
-            "down_payment": 132200000,
-            "interim_payment": 793200000,
-            "balance": 396600000,
-            "estimated_jeonse": 548211304,
-            "jeonse_investment": 773788696,
-            "loan_amount": 957078683,
-            "loan_investment": 364921317,
-            "ltv_rate": 0.8,
-            "ltv_limit": 1057600000,
-            "dsr_limit_amount": 957078683,
-            "interim_interest": 63456000,
-            "jeonse_ratio": 0.6
-          }
-        },
-        {
           "housing_type": "84OPB",
           "supply_area": 0.0,
           "exclusive_area": 84.93,
@@ -3705,27 +3522,27 @@
           }
         },
         {
-          "housing_type": "84OA1",
+          "housing_type": "84OPA",
           "supply_area": 0.0,
-          "exclusive_area": 84.73,
-          "supply_price": 1322000000,
-          "price_per_pyeong": 1322000000,
-          "market_price": 913685507,
-          "profit": -408314493,
-          "household_count": 26,
+          "exclusive_area": 84.95,
+          "supply_price": 1391000000,
+          "price_per_pyeong": 1391000000,
+          "market_price": 916057876,
+          "profit": -474942124,
+          "household_count": 2,
           "price_source": "실거래 중위가 (69건, x65%)",
           "funding": {
-            "down_payment": 132200000,
-            "interim_payment": 793200000,
-            "balance": 396600000,
-            "estimated_jeonse": 548211304,
-            "jeonse_investment": 773788696,
+            "down_payment": 139100000,
+            "interim_payment": 834600000,
+            "balance": 417300000,
+            "estimated_jeonse": 549634725,
+            "jeonse_investment": 841365275,
             "loan_amount": 957078683,
-            "loan_investment": 364921317,
+            "loan_investment": 433921317,
             "ltv_rate": 0.8,
-            "ltv_limit": 1057600000,
+            "ltv_limit": 1112800000,
             "dsr_limit_amount": 957078683,
-            "interim_interest": 63456000,
+            "interim_interest": 66768000,
             "jeonse_ratio": 0.6
           }
         },
@@ -3755,27 +3572,52 @@
           }
         },
         {
-          "housing_type": "84OPA",
+          "housing_type": "84OA1",
           "supply_area": 0.0,
-          "exclusive_area": 84.95,
-          "supply_price": 1391000000,
-          "price_per_pyeong": 1391000000,
-          "market_price": 916057876,
-          "profit": -474942124,
-          "household_count": 2,
+          "exclusive_area": 84.73,
+          "supply_price": 1322000000,
+          "price_per_pyeong": 1322000000,
+          "market_price": 913685507,
+          "profit": -408314493,
+          "household_count": 26,
           "price_source": "실거래 중위가 (69건, x65%)",
           "funding": {
-            "down_payment": 139100000,
-            "interim_payment": 834600000,
-            "balance": 417300000,
-            "estimated_jeonse": 549634725,
-            "jeonse_investment": 841365275,
+            "down_payment": 132200000,
+            "interim_payment": 793200000,
+            "balance": 396600000,
+            "estimated_jeonse": 548211304,
+            "jeonse_investment": 773788696,
             "loan_amount": 957078683,
-            "loan_investment": 433921317,
+            "loan_investment": 364921317,
             "ltv_rate": 0.8,
-            "ltv_limit": 1112800000,
+            "ltv_limit": 1057600000,
             "dsr_limit_amount": 957078683,
-            "interim_interest": 66768000,
+            "interim_interest": 63456000,
+            "jeonse_ratio": 0.6
+          }
+        },
+        {
+          "housing_type": "84OA",
+          "supply_area": 0.0,
+          "exclusive_area": 84.73,
+          "supply_price": 1322000000,
+          "price_per_pyeong": 1322000000,
+          "market_price": 913685507,
+          "profit": -408314493,
+          "household_count": 56,
+          "price_source": "실거래 중위가 (69건, x65%)",
+          "funding": {
+            "down_payment": 132200000,
+            "interim_payment": 793200000,
+            "balance": 396600000,
+            "estimated_jeonse": 548211304,
+            "jeonse_investment": 773788696,
+            "loan_amount": 957078683,
+            "loan_investment": 364921317,
+            "ltv_rate": 0.8,
+            "ltv_limit": 1057600000,
+            "dsr_limit_amount": 957078683,
+            "interim_interest": 63456000,
             "jeonse_ratio": 0.6
           }
         }
