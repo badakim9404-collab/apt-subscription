@@ -1,6 +1,643 @@
 {
-  "updated_at": "2026-12-22 05:22:43",
-  "total_collected": 0,
-  "total_filtered": 0,
-  "items": []
+  "updated_at": "2026-12-23 06:21:02",
+  "total_collected": 62,
+  "total_filtered": 12,
+  "items": [
+    {
+      "id": "2026000613",
+      "name": "장안 솔렌시아 아파트",
+      "region": "서울",
+      "sido": "서울",
+      "sigungu": "",
+      "address": "서울특별시 동대문구 장안동 330.-6,10번지",
+      "constructor": "주식회사 아모로워터",
+      "homepage": "https://www.장안솔렌시아아파트.com",
+      "total_households": 39,
+      "status": "접수예정",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-21",
+        "special_supply_date": "2026-12-31",
+        "first_priority_date": "2027-01-04",
+        "second_priority_date": "2027-01-06",
+        "winner_announce_date": "2027-01-12",
+        "contract_start": "2027-01-24",
+        "contract_end": "2027-01-26",
+        "move_in_date": "202701",
+        "receipt_start": "2026-12-31",
+        "receipt_end": "2027-01-06"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+      },
+      "regulations": {
+        "is_speculative_zone": true,
+        "is_adjusted_zone": true,
+        "is_price_cap": false,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "소유권이전등기 시까지",
+          "detail": "투기과열지구 내 전매 금지. 소유권이전등기 완료 전까지 전매 불가.",
+          "severity": "강함"
+        },
+        "rewin_restriction": {
+          "period": "10년",
+          "detail": "투기과열지구 당첨 시 10년간 재당첨 제한."
+        },
+        "residency_obligation": {
+          "period": "없음",
+          "detail": "거주의무 없음.",
+          "required": false
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000628",
+      "name": "영종에테르자이르네",
+      "region": "인천",
+      "sido": "인천",
+      "sigungu": "",
+      "address": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
+      "constructor": "신영부동산신탁(주)",
+      "homepage": "https://영종에테르자이르네.com",
+      "total_households": 438,
+      "status": "접수예정",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-18",
+        "special_supply_date": "2026-12-28",
+        "first_priority_date": "2026-12-29",
+        "second_priority_date": "2026-12-30",
+        "winner_announce_date": "2027-01-07",
+        "contract_start": "2027-01-18",
+        "contract_end": "2027-01-20",
+        "move_in_date": "202909",
+        "receipt_start": "2026-12-28",
+        "receipt_end": "2026-12-30"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": true,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "3~5년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 3~5년.",
+          "severity": "보통"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "2~3년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 2~3년 실거주 의무.",
+          "required": true
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000616",
+      "name": "검단 서해그랑블 라비에",
+      "region": "인천",
+      "sido": "인천",
+      "sigungu": "",
+      "address": "인천광역시 검단구 왕길동 산136번지 일원",
+      "constructor": "주식회사 더시온",
+      "homepage": "https://www.검단서해그랑블라비에.com",
+      "total_households": 620,
+      "status": "접수예정",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-18",
+        "special_supply_date": "2026-12-28",
+        "first_priority_date": "2026-12-29",
+        "second_priority_date": "2026-12-30",
+        "winner_announce_date": "2027-01-07",
+        "contract_start": "2027-01-18",
+        "contract_end": "2027-01-20",
+        "move_in_date": "203010",
+        "receipt_start": "2026-12-28",
+        "receipt_end": "2026-12-30"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": false,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "6개월~1년",
+          "detail": "비규제지역. 최소 전매제한 적용.",
+          "severity": "약함"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "없음",
+          "detail": "거주의무 없음.",
+          "required": false
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000648",
+      "name": "수원당수지구 B-3블록 공공분양주택",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+      "constructor": "한국토지주택공사 경기남부지역본부",
+      "homepage": "https://apply.lh.or.kr",
+      "total_households": 394,
+      "status": "접수예정",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-18",
+        "special_supply_date": null,
+        "first_priority_date": "2026-12-28",
+        "second_priority_date": "2026-12-30",
+        "winner_announce_date": "2027-01-14",
+        "contract_start": "2027-04-06",
+        "contract_end": "2027-04-09",
+        "move_in_date": "202907",
+        "receipt_start": "2026-12-28",
+        "receipt_end": "2026-12-30"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": true,
+        "is_public_zone": true,
+        "resale_restriction": {
+          "period": "3~5년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 3~5년.",
+          "severity": "보통"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "2~3년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 2~3년 실거주 의무.",
+          "required": true
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000642",
+      "name": "지웰 엘리움 양주 덕계역(2회차)",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
+      "constructor": "주식회사 신영피에프브이제3호",
+      "homepage": "https://sales.g-well.co.kr/yjdg/",
+      "total_households": 240,
+      "status": "접수예정",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-18",
+        "special_supply_date": "2026-12-28",
+        "first_priority_date": "2026-12-29",
+        "second_priority_date": "2026-12-30",
+        "winner_announce_date": "2027-01-06",
+        "contract_start": "2027-01-18",
+        "contract_end": "2027-01-20",
+        "move_in_date": "202904",
+        "receipt_start": "2026-12-28",
+        "receipt_end": "2026-12-30"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": false,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "6개월~1년",
+          "detail": "비규제지역. 최소 전매제한 적용.",
+          "severity": "약함"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "없음",
+          "detail": "거주의무 없음.",
+          "required": false
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000646",
+      "name": "힐스테이트 고덕엘리스트 A35BL",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
+      "constructor": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+      "homepage": "https://hillstate.co.kr/s/gd",
+      "total_households": 753,
+      "status": "접수중",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-17",
+        "special_supply_date": "2026-12-22",
+        "first_priority_date": "2026-12-23",
+        "second_priority_date": "2026-12-24",
+        "winner_announce_date": "2027-01-04",
+        "contract_start": "2027-02-15",
+        "contract_end": "2027-02-18",
+        "move_in_date": "203006",
+        "receipt_start": "2026-12-22",
+        "receipt_end": "2026-12-24"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": true,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "3~5년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 3~5년.",
+          "severity": "보통"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "2~3년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 2~3년 실거주 의무.",
+          "required": true
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000645",
+      "name": "힐스테이트 고덕엘리스트 A34BL",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
+      "constructor": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+      "homepage": "https://hillstate.co.kr/s/gd",
+      "total_households": 679,
+      "status": "접수중",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-17",
+        "special_supply_date": "2026-12-22",
+        "first_priority_date": "2026-12-23",
+        "second_priority_date": "2026-12-24",
+        "winner_announce_date": "2027-01-05",
+        "contract_start": "2027-02-15",
+        "contract_end": "2027-02-18",
+        "move_in_date": "203006",
+        "receipt_start": "2026-12-22",
+        "receipt_end": "2026-12-24"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": true,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "3~5년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 3~5년.",
+          "severity": "보통"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "2~3년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 2~3년 실거주 의무.",
+          "required": true
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000640",
+      "name": "힐스테이트 고덕엘리스트 A31BL",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+      "constructor": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+      "homepage": "https://hillstate.co.kr/s/gd",
+      "total_households": 690,
+      "status": "접수중",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-17",
+        "special_supply_date": "2026-12-22",
+        "first_priority_date": "2026-12-23",
+        "second_priority_date": "2026-12-24",
+        "winner_announce_date": "2027-01-06",
+        "contract_start": "2027-02-15",
+        "contract_end": "2027-02-18",
+        "move_in_date": "202907",
+        "receipt_start": "2026-12-22",
+        "receipt_end": "2026-12-24"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": true,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "3~5년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 3~5년.",
+          "severity": "보통"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "2~3년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 2~3년 실거주 의무.",
+          "required": true
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000644",
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+      "constructor": "한국토지주택공사 경기남부지역본부",
+      "homepage": "https://apply.lh.or.kr",
+      "total_households": 301,
+      "status": "접수중",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-11",
+        "special_supply_date": null,
+        "first_priority_date": "2026-12-21",
+        "second_priority_date": "2027-01-05",
+        "winner_announce_date": "2027-01-15",
+        "contract_start": "2027-04-06",
+        "contract_end": "2027-04-08",
+        "move_in_date": "203004",
+        "receipt_start": "2026-12-21",
+        "receipt_end": "2027-01-05"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": true,
+        "is_public_zone": true,
+        "resale_restriction": {
+          "period": "3~5년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 3~5년.",
+          "severity": "보통"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "2~3년",
+          "detail": "분양가상한제 적용 단지. 시세 차이에 따라 2~3년 실거주 의무.",
+          "required": true
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026000610",
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+      "constructor": "금광동4071번지가로주택정비사업조합",
+      "homepage": "https://arc-thehue.com",
+      "total_households": 140,
+      "status": "접수중",
+      "subscription_type": "APT",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-11",
+        "special_supply_date": "2026-12-21",
+        "first_priority_date": "2026-12-22",
+        "second_priority_date": "2026-12-24",
+        "winner_announce_date": "2026-12-31",
+        "contract_start": "2027-01-12",
+        "contract_end": "2027-01-14",
+        "move_in_date": "203005",
+        "receipt_start": "2026-12-21",
+        "receipt_end": "2026-12-24"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "APT",
+        "rent_secd": "분양주택",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
+      },
+      "regulations": {
+        "is_speculative_zone": true,
+        "is_adjusted_zone": true,
+        "is_price_cap": false,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "소유권이전등기 시까지",
+          "detail": "투기과열지구 내 전매 금지. 소유권이전등기 완료 전까지 전매 불가.",
+          "severity": "강함"
+        },
+        "rewin_restriction": {
+          "period": "10년",
+          "detail": "투기과열지구 당첨 시 10년간 재당첨 제한."
+        },
+        "residency_obligation": {
+          "period": "없음",
+          "detail": "거주의무 없음.",
+          "required": false
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026910326",
+      "name": "아르뮤제자이",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 안산시 상록구 성포동 586번지 일원",
+      "constructor": "우리자산신탁 주식회사",
+      "homepage": "https://xi.co.kr/armusee",
+      "total_households": 156,
+      "status": "접수예정",
+      "subscription_type": "무순위/잔여",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-21",
+        "special_supply_date": null,
+        "first_priority_date": "",
+        "second_priority_date": "",
+        "winner_announce_date": "2027-01-04",
+        "contract_start": "2027-01-05",
+        "contract_end": "2027-01-05",
+        "move_in_date": "203103",
+        "receipt_start": "2026-12-28",
+        "receipt_end": "2026-12-28"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "무순위",
+        "rent_secd": "",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": false,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "6개월~1년",
+          "detail": "비규제지역. 최소 전매제한 적용.",
+          "severity": "약함"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "없음",
+          "detail": "거주의무 없음.",
+          "required": false
+        }
+      },
+      "models": []
+    },
+    {
+      "id": "2026910323",
+      "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+      "region": "경기",
+      "sido": "경기",
+      "sigungu": "",
+      "address": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
+      "constructor": "(주)금강주택",
+      "homepage": "https://blog.naver.com/kkvista",
+      "total_households": 7,
+      "status": "접수마감",
+      "subscription_type": "무순위/잔여",
+      "max_profit": 0,
+      "schedule": {
+        "announcement_date": "2026-12-18",
+        "special_supply_date": null,
+        "first_priority_date": "",
+        "second_priority_date": "",
+        "winner_announce_date": "2026-12-29",
+        "contract_start": "2027-01-11",
+        "contract_end": "2027-01-12",
+        "move_in_date": "202702",
+        "receipt_start": "2026-12-23",
+        "receipt_end": "2026-12-23"
+      },
+      "qualification": {
+        "region_limit": "",
+        "house_type": "무순위",
+        "rent_secd": "",
+        "apply_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323"
+      },
+      "regulations": {
+        "is_speculative_zone": false,
+        "is_adjusted_zone": false,
+        "is_price_cap": false,
+        "is_public_zone": false,
+        "resale_restriction": {
+          "period": "6개월~1년",
+          "detail": "비규제지역. 최소 전매제한 적용.",
+          "severity": "약함"
+        },
+        "rewin_restriction": {
+          "period": "없음",
+          "detail": "비규제지역은 재당첨 제한 없음."
+        },
+        "residency_obligation": {
+          "period": "없음",
+          "detail": "거주의무 없음.",
+          "required": false
+        }
+      },
+      "models": []
+    }
+  ]
 }
